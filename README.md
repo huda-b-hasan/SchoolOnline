@@ -72,3 +72,26 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+
+## Git and GitHub Foundations Lab
+
+This section documents the Git and GitHub workflow practiced in Lab 0.
+
+### What I Learned
+
+- Forking and cloning a GitHub repository.
+- Configuring and verifying Git remotes.
+- Creating and switching between feature branches.
+- Updating the `.gitignore` file.
+- Editing Markdown files.
+- Staging and committing changes.
+- Pushing branches to GitHub.
+- Creating and merging Pull Requests.
+
+### Git Workflow
+
+Fork → Clone → Branch → Edit → Stage → Commit → Push → Pull Request → Merge
+
+### Feature Branch
+
+`lab/git-foundations`
