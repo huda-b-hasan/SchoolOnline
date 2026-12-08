@@ -106,3 +106,21 @@ logs/
 .Trashes
 ehthumbs.db
 Thumbs.db
+# Editor files
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Log files
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
